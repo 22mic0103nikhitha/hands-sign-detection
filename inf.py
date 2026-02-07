@@ -10,7 +10,7 @@ import random
 from google import genai
 
 # Initialize Gemini API Client
-client = genai.Client(api_key="AIzaSyDwi3wBeDiowAEu2Sje76M2kF4ATpcW4lw")
+client = genai.Client(api_key)
 
 # Load the trained model
 model_dict = pickle.load(open('./model.p', 'rb'))
@@ -143,3 +143,4 @@ print("Generated Word:", response.text.strip())
 
 cap.release()
 cv2.destroyAllWindows()
+
